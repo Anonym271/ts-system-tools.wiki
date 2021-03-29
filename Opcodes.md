@@ -17,8 +17,8 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |006B|107||unknown|One number (`0`, `2000`)|
 |**006C**|108||Again some kind of `char_sprite`|same as `char_sprite`|
 |006D|109||unknown|None|
-|006E|110||Something with variables|Binary data containing variable names|
-|0071|113||Something with variables|Binary data containing variable names|
+|**006E**|110|`if`|Execute next statement only if expression is true|Variable expression (details will follow)|
+|**0071**|113|`set`|Set variable to a value|Variable expression (details will follow)|
 |0072|114||Some special kind of jump or call|Scene label, the unusual kinds (`a03@S3`, `b04d@THROW`, `c19_H@TOTAL1`, `d24@T1`, ...)|
 |0073|115||unknown|Just one or two bytes|
 |0075|117||unknown|Mostly 1 or 2 numbers (`13`, `20 1000`, `stop 500`)|
