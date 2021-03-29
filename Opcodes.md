@@ -31,7 +31,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |007C|124|`call`|Call a scene (with returning)|Scene label (`a00@a00`)|
 |0099|153||unknown|None|
 |009A|154||unknown|None|
-|00A0|160|èxit`|Exit the application (or return to menu)|None|
+|00A0|160|`exit`|Exit the application (or return to menu)|None|
 |00A3|163|`voice`|Play voice file|voice file name (`v_ha0000`)|
 |**00B4**|180|`chara_move`|Move character to position|\<chara\> \<x\> \<y\> \<z\> [unkn. coord] [0/1/2] (`ha -300 0 -400`, `nt 100 -10 -200 150 2`). Last one could be a speed modifier or something.|
 |00BB|187||unknown|one or two coordinates (usually one)|
