@@ -23,7 +23,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |0073|115||unknown|Just one or two bytes|
 |0075|117||unknown|Mostly 1 or 2 numbers (`13`, `20 1000`, `stop 500`)|
 |0076|118||unknown|1 number (`500`) or none|
-|0077|119||Play sound effect|SE name (`se016`)|
+|0077|119|`sound`|Play sound effect|SE name (`se016`)|
 |0078|120||unknown|Again 1 or 2 numbers|
 |0079|121|`char_sprite`|Set character sprite (& position, if given) and show character|\<chara\> \<face\> \<outfit\> [x y z] (`ha kanasii SEI_B_DEF`, `ha yorokob2 SEI_A_DEF 0 0 -400`)|
 |**007A**|122|`char_hide`|Hide given character, or all if none is given|Character ID (`ha`) or none (or `0` in one case, wtf?!)|
