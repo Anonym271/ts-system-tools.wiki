@@ -1,0 +1,64 @@
+This is a summary of everything I have found out about the opcodes in the scene system so far.
+
+There are **59 opcodes** in total used in the game Tropical Kiss. The ones that need further research (besides the unknown ones) are **marked**:
+|Opcode (Hex)|Opcode (Dec)|Name|Description|Argument (Example)|
+|-----------:|-----------:|----|-----------|---------|
+|0003|  3|`return`|Return to the current scene & render frame|Probably some kind of debug output, contains text and XML tags. Nearly always just `\n`|
+|0004|  4||Probably something with the map|Scene label (`a03@S1`, `c19_H@SEL1`)|
+|0007|  7||Set current speaker name?|Text (Shift-JIS encoded)|
+|0032| 50|`text`|Show dialog text|Text (Shift-JIS encoded)|
+|0045| 69||unknown|None|
+|0048| 72||unknown|None|
+|005A| 90|`jump`|Jump to scene (without returning)|Scene label (`a00@S1`)|
+|0065|101|`event_cg`|Hide all characters, set background to given event CG|CG name (`EV_HA02_0`) or `black`, `white`|
+|**0066**|102|`event_cg_`|Same as `event_cg` (?), only used once|CG name (`EV_IZ01_0`) or `black`, `white` (probably)|
+|0067|103|`bg`|Set background image|BG name (`bg11_0`) or `black`, `white`|
+|0069|105||unknown|One number (`0`, `2000`)|
+|006B|107||unknown|One number (`0`, `2000`)|
+|**006C**|108||Again some kind of `char_sprite`|same as `char_sprite`|
+|006D|109||unknown|None|
+|006E|110||Something with variables|Binary data containing variable names|
+|0071|113||Something with variables|Binary data containing variable names|
+|0072|114||Some special kind of jump or call|Scene label, the unusual kinds (`a03@S3`, `b04d@THROW`, `c19_H@TOTAL1`, `d24@T1`, ...)|
+|0073|115||unknown|Just one or two bytes|
+|0075|117||unknown|Mostly 1 or 2 numbers (`13`, `20 1000`, `stop 500`)|
+|0076|118||unknown|1 number (`500`) or none|
+|0077|119||Play sound effect|SE name (`se016`)|
+|0078|120||unknown|Again 1 or 2 numbers|
+|0079|121|`char_sprite`|Set character sprite (& position, if given) and show character|\<chara\> \<face\> \<outfit\> [x y z] (`ha kanasii SEI_B_DEF`, `ha yorokob2 SEI_A_DEF 0 0 -400`)|
+|**007A**|122|`char_hide`|Hide given character, or all if none is given|Character ID (`ha`) or none (or `0` in one case, wtf?!)|
+|**007B**|123|`char_sprite_`|Same as `char_sprite` (?), only used once|\<chara\> \<face\> \<outfit\> (`nt tanosii sfk_b`) (and maybe also position)|
+|007C|124|`call`|Call a scene (with returning)|Scene label (`a00@a00`)|
+|0099|153||unknown|None|
+|009A|154||unknown|None|
+|00A0|160||unknown|None|
+|00A3|163|`voice`|Play voice file|voice file name (`v_ha0000`)|
+|**00B4**|180|`chara_move`|Move character to position|\<chara\> \<x\> \<y\> \<z\> [unkn. coord] [0/1/2] (`ha -300 0 -400`, `nt 100 -10 -200 150 2`). Last one could be a speed modifier or something.|
+|00BB|187||unknown|one or two coordinates (usually one)|
+|**00E7**|231|`video`|Probably play video file (didn't check)|`op`, `ED_Main`, `ED_Main2`|
+|**00E9**|233|`sound_`|Play sound effect, only used once|`SE062`|
+|00EA|234||unknown|none or `2000` (coordinate?)|
+|00EB|235||apply or remove effect|`sepia`, `Grayscale` or none|
+|00EC|236||apply or remove effect|`sepia`, `Grayscale` or none|
+|00ED|237||unknown|`white`, `black`, `shite` (?)|
+|00EF|239||Something with the chip images|<number> <filename> (`0 CI_SD01`)|
+|00F0|240||unknown|`0` to `7`|
+|00F1|241||unknown|`0` to `7`|
+|**00F5**|245|`camera`|Move camera|\<x\> \<y\> \<z\> [unkn. coord] [0/1/2] (`200 300 400`, `450 350 650 250 2`)|
+|00F6|246||unknown|`0` or `1`|
+|00F7|247||unknown|none|
+|00F8|248||unknown|none|
+|**00FE**|254|`date_a`|Show date screen|Date in M/D format (`6/16`)|
+|**00FF**|255|`date_b`|Show date screen|Date in M/D format (`6/16`)|
+|**0101**|257|`date_c`|Show date screen|Date in M/D format (`6/16`)|
+|0102|258||unknown|Text (Shift-JIS encoded)|
+|0103|259||unknown|none|
+|0104|260||unknown|none|
+|0105|261||unknown|none|
+|0106|262||unknown|`413 307 1500` or something near to this|
+|0107|263||unknown|none|
+|0108|264||unknown|none|
+|0109|265||unknown|none|
+|010A|266||unknown|none|
+|010B|267||unknown|Text (Shift-JIS encoded)|
+|010C|268||unknown|`0` or `1`|
