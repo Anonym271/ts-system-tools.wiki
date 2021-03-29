@@ -5,7 +5,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |-----------:|-----------:|----|-----------|---------|
 |0003|  3|`end`|End of a frame. Render and return to scene.|Probably debug output, contains text and XML tags. Nearly always just `\n`|
 |0004|  4||Probably something with the map|Scene label (`a03@S1`, `c19_H@SEL1`)|
-|0007|  7||Set current speaker name?|Text (Shift-JIS encoded)|
+|0007|  7|`speaker`|Set current speaker name|Text (Shift-JIS encoded)|
 |0032| 50|`text`|Show dialog text|Text (Shift-JIS encoded)|
 |0045| 69||unknown|None|
 |0048| 72|`begin`|Begin of a frame. Usually not present at beginning of scene.|None|
@@ -60,5 +60,5 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |0108|264||unknown|none|
 |0109|265||unknown|none|
 |010A|266||unknown|none|
-|010B|267||unknown|Text (Shift-JIS encoded)|
+|010B|267|`title`|Set current chapter title|Text (Shift-JIS encoded)|
 |010C|268||unknown|`0` or `1`|
