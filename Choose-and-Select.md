@@ -2,7 +2,7 @@ The operations `choose` and `select` are a rare example of macro instructions th
 
 An example could look like this:
 ```
-choose    "\x3"              # The number of choices following, just one byte
+choose    "\x3"              # A choose-select block with 3 options will follow
 show      "Option 1"         # Text for option 1
 select    "a00@S02"          # Call label a00@S02 in case option 1 was selected
 show      "Another option"   # Text for option 2
