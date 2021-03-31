@@ -3,11 +3,11 @@ This is a summary of everything I have found out about the opcodes in the scene 
 There are **59 opcodes** in total used in the game Tropical Kiss. The ones that need further research (besides the unknown ones) are **marked**:
 |Opcode (Hex)|Opcode (Dec)|Name|Description|Argument (Example)|
 |-----------:|-----------:|----|-----------|---------|
-|0003|  3|`end`|End of a frame. Render and return to scene.|Probably debug output, contains text and XML tags. Nearly always just `\n`|
+|0003|  3|`show`|Render frame and wait for input.|Probably debug output, contains text and XML tags. Nearly always just `\n`|
 |0004|  4||Probably something with the map|Scene label (`a03@S1`, `c19_H@SEL1`)|
 |0007|  7|`speaker`|Set current speaker name|Text (Shift-JIS encoded)|
 |0032| 50|`text`|Show dialog text|Text (Shift-JIS encoded)|
-|0045| 69||unknown|None|
+|0045| 69|`return`|Return from frame / function.|None|
 |0048| 72|`begin`|Begin of a frame. Usually not present at beginning of scene.|None|
 |005A| 90|`jump`|Jump to scene (without returning)|Scene label (`a00@S1`)|
 |0065|101|`event_cg`|Hide all characters, set background to given event CG|CG name (`EV_HA02_0`) or `black`, `white`|
