@@ -8,7 +8,7 @@ select    "a00@S02"          # Call label a00@S02 in case option 1 was selected
 show      "Another option"   # Text for option 2
 select    "a01@S03"          # Call label a01@S03 in case option 2 was selected
 show      "Last option"      # Text for option 3
-select    "a03@SEL1"          # Call label a03@S01 in case option 3 was selected
+select    "a03@SEL1"         # Call label a03@S01 in case option 3 was selected
 ```
 
 The scenes that the `select`s call are usually labelled with an S or SEL.
