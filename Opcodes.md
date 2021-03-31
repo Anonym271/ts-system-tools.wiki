@@ -4,7 +4,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |Opcode (Hex)|Opcode (Dec)|Name|Description|Argument (Example)|
 |-----------:|-----------:|----|-----------|---------|
 |0003|  3|`show`|Render frame and wait for input.|Probably debug output, contains text and XML tags. Nearly always just `\n`|
-|0004|  4||Probably something with the map|Scene label (`a03@S1`, `c19_H@SEL1`)|
+|**0004**|  4|`select`|Option of a `choose` operation. Detail will follow...|Scene label (`a03@S1`, `c19_H@SEL1`)|
 |0007|  7|`speaker`|Set current speaker name|Text (Shift-JIS encoded)|
 |0032| 50|`text`|Show dialog text|Text (Shift-JIS encoded)|
 |0045| 69|`return`|Return from frame / function.|None|
@@ -20,7 +20,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |**006E**|110|`if`|Execute next statement only if expression is true|Variable expression (details will follow)|
 |**0071**|113|`set`|Set variable to a value|Variable expression (details will follow)|
 |0072|114||Some special kind of jump or call|Scene label, the unusual kinds (`a03@S3`, `b04d@THROW`, `c19_H@TOTAL1`, `d24@T1`, ...)|
-|0073|115||unknown|Just one or two bytes|
+|**0073**|115|`choose`|Lets the player choose between different options (`select`). Details following soon&trade;...|Number of choices, binary, one byte|
 |0075|117||unknown|Mostly 1 or 2 numbers (`13`, `20 1000`, `stop 500`)|
 |0076|118||unknown|1 number (`500`) or none|
 |0077|119|`sound`|Play sound effect|SE name (`se016`)|
