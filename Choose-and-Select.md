@@ -1,4 +1,4 @@
-The operations `choose` and `select` are a rare example of macro instructions that depend on each other. They could be compared to a `switch-case` in other languages and are used to execute conditional calls based on the user's decision. The `choose "\xn"` instruction marks the beginning of such a block and is followed by _n_ pairs of a `text` (defining the text shown to the user for this option) and a `select` (containing the call that should be performed when choosing this option).
+The operations `choose` and `select` are a rare example of macro instructions that depend on each other. They could be compared to a `switch-case` in other languages and are used to execute conditional calls based on the user's decision (multiple choice questions). The `choose "\xn"` instruction marks the beginning of such a block and is followed by _n_ pairs of a `show` (defining the text shown to the user for this option) and a `select` (containing the call that should be performed when choosing this option).
 
 An example could look like this:
 ```
