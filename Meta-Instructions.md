@@ -16,4 +16,4 @@ meta            "\n"                     # The "Display text" command
 ```
 This example (taken from the game) displays the following text: 俺は何もないところで<ruby>躓<rt>つまづ</ruby>いてしまったのだ。
 
-So in fact this is as if you would write "俺は何もないところで<RB "つまづ">躓&le;/rb>いてしまったのだ。", but you have to give the parts containing XML to the engine before it gets converted to text.
+So in fact this is as if you would write "俺は何もないところで<RB "つまづ">躓&lt;/rb>いてしまったのだ。", but you have to give the parts containing XML to the engine before it gets converted to text.
