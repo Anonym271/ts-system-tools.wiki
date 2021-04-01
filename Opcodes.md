@@ -19,7 +19,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |006D|109||unknown|None|
 |**006E**|110|`if`|Execute next statement only if expression is true|Variable expression (details will follow)|
 |**0071**|113|`set`|Set variable to a value|Variable expression (details will follow)|
-|0072|114||Some special kind of jump or call|Scene label, the unusual kinds (`a03@S3`, `b04d@THROW`, `c19_H@TOTAL1`, `d24@T1`, ...)|
+|0072|114|`jump`|Jump to scene without returning|Scene label (`a03@S3`)|
 |**0073**|115|`choose`|Lets the player choose between different `select` options. [Details](https://github.com/Anonym271/ts-system-tools/wiki/Choose-and-Select)|Number of choices, binary, one byte|
 |0075|117||unknown|Mostly 1 or 2 numbers (`13`, `20 1000`, `stop 500`)|
 |0076|118||unknown|1 number (`500`) or none|
