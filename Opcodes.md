@@ -9,7 +9,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |0032| 50|`text`|Set dialog text|Text (Shift-JIS encoded)|
 |0045| 69|`return`|Return from frame / function.|None|
 |0048| 72|`begin`|Begin of a frame. Usually not present at beginning of scene.|None|
-|005A| 90|`jump`|Jump to scene (without returning)|Scene label (`a00@S1`)|
+|005A| 90|`scene`|Set current scene label (always the instruction at a scene's base)|Scene label (`a00@S1`)|
 |0065|101|`event_cg`|Hide all characters, set background to given event CG|CG name (`EV_HA02_0`) or `black`, `white`|
 |**0066**|102|`event_cg_`|Same as `event_cg` (?), only used once|CG name (`EV_IZ01_0`) or `black`, `white` (probably)|
 |0067|103|`bg`|Set background image|BG name (`bg11_0`) or `black`, `white`|
