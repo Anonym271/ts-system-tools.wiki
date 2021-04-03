@@ -40,14 +40,14 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |00EA|234||unknown|none or `2000` (coordinate?)|
 |00EB|235||apply or remove effect|`sepia`, `Grayscale` or none|
 |00EC|236||apply or remove effect|`sepia`, `Grayscale` or none|
-|00ED|237|`hide_col`|Set color to show when `hide_scene` is active|`white`, `black`, `shite` (prob. typo by devs)|
+|00ED|237|`hide_col`|Set color to show when `scene_hide` is active|`white`, `black`, `shite` (prob. typo by devs)|
 |00EF|239||Something with the chip images|<number> <filename> (`0 CI_SD01`)|
 |00F0|240||unknown|`0` to `7`|
 |00F1|241||unknown|`0` to `7`|
 |**00F5**|245|`camera`|Move camera|\<x\> \<y\> \<z\> [unkn. coord] [0/1/2] (`200 300 400`, `450 350 650 250 2`)|
 |00F6|246||unknown|`0` or `1`|
-|00F7|247||unknown|none|
-|00F8|248|`hide_scene`|Hides everything in the scene (except text)|none|
+|00F7|247|`scene_show`|Shows the scene (if hidden by `scene_hide`)|none|
+|00F8|248|`scene_hide`|Hides everything in the scene (except text)|none|
 |**00FE**|254|`date_a`|Show date screen (slow)|Date in M/D format (`6/16`)|
 |**00FF**|255|`date_b`|Show date screen (fast)|Date in M/D format (`6/16`)|
 |**0101**|257|`map`|Show [[Map]]|Date in M/D format (`6/16`)|
