@@ -34,7 +34,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |**00A0**|160|`exit`|Exit the application (Probably. Occurs 2x in a row sometimes)|None|
 |00A3|163|`voice`|Play voice file|voice file name (`v_ha0000`)|
 |**00B4**|180|`char_move`|Move character to position|\<chara\> \<x\> \<y\> \<z\> [unkn. coord] [0/1/2] (`ha -300 0 -400`, `nt 100 -10 -200 150 2`). Last one could be a speed modifier or something.|
-|00BB|187|`sleep`|Sleep in milliseconds|Time in ms. May have a second arg, I have no idea what it does.|
+|00BB|187|`wait`|Sleep for n milliseconds|Time in ms. May have a second arg, I have no idea what it does.|
 |**00E7**|231|`video`|Play video file|`op`, `ED_Main`, `ED_Main2`|
 |**00E9**|233|`sound_`|Play sound effect, only used once|`SE062`|
 |00EA|234||unknown|none or `2000` (coordinate?)|
