@@ -40,7 +40,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |00EA|234||unknown|none or `2000` (coordinate?)|
 |00EB|235||apply or remove effect|`sepia`, `Grayscale` or none|
 |00EC|236||apply or remove effect|`sepia`, `Grayscale` or none|
-|00ED|237||unknown|`white`, `black`, `shite` (?)|
+|00ED|237|`hide_col`|Set color to show when `hide_scene` is active|`white`, `black`, `shite` (prob. typo by devs)|
 |00EF|239||Something with the chip images|<number> <filename> (`0 CI_SD01`)|
 |00F0|240||unknown|`0` to `7`|
 |00F1|241||unknown|`0` to `7`|
