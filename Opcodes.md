@@ -14,7 +14,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |**0066**|102|`event_cg_`|Same as `event_cg` (?), only used once|CG name (`EV_IZ01_0`) or `black`, `white` (probably)|
 |0067|103|`bg`|Set background image|BG name (`bg11_0`) or `black`, `white`|
 |0069|105||unknown|One number (`0`, `2000`)|
-|006B|107||unknown|One number (`0`, `2000`)|
+|006B|107|`char_speed`|Sets the speed (duration in ms) of the **next** character movement/show/hide animation.|Duration in ms (`0`, `2000`)|
 |**006C**|108||Again some kind of `char_sprite`|same as `char_sprite`|
 |006D|109||unknown|None|
 |**006E**|110|`if`|Execute next statement only if expression is true|Variable expression (details will follow)|
