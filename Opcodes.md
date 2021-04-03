@@ -44,7 +44,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |00EF|239||Something with the chip images|<number> <filename> (`0 CI_SD01`)|
 |00F0|240||unknown|`0` to `7`|
 |00F1|241||unknown|`0` to `7`|
-|**00F5**|245|`camera`|Move camera|\<x\> \<y\> \<z\> [unkn. coord] [&#x200B;[[Movement]]&#x200B;] (`450 350 650 250 2`)|
+|**00F5**|245|`camera`|Move camera|\<x\> \<y\> \<z\> [duration (ms)] [&#x200B;[[Movement]]&#x200B;] (`450 350 650 250 2`)|
 |00F6|246||unknown|`0` or `1`|
 |00F7|247|`scene_show`|Shows the scene (if hidden by `scene_hide`)|none|
 |00F8|248|`scene_hide`|Hides everything in the scene (except text)|none|
