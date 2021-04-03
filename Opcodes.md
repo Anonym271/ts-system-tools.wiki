@@ -48,9 +48,9 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |00F6|246||unknown|`0` or `1`|
 |00F7|247||unknown|none|
 |00F8|248||unknown|none|
-|**00FE**|254|`date_a`|Show date screen|Date in M/D format (`6/16`)|
-|**00FF**|255|`date_b`|Show date screen|Date in M/D format (`6/16`)|
-|**0101**|257|`date_c`|Show date screen|Date in M/D format (`6/16`)|
+|**00FE**|254|`date_a`|Show date screen (slow)|Date in M/D format (`6/16`)|
+|**00FF**|255|`date_b`|Show date screen (fast)|Date in M/D format (`6/16`)|
+|**0101**|257|`map`|Show [[Map]]|Date in M/D format (`6/16`)|
 |0102|258||unknown|Text (Shift-JIS encoded)|
 |0103|259||unknown|none|
 |0104|260||unknown|none|
