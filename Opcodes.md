@@ -33,7 +33,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |009A|154||unknown|None|
 |**00A0**|160|`exit`|Exit the application (Probably. Occurs 2x in a row sometimes)|None|
 |00A3|163|`voice`|Play voice file|voice file name (`v_ha0000`)|
-|**00B4**|180|`char_move`|Move character to position|\<chara\> \<x\> \<y\> \<z\> [unkn. coord] [0/1/2] (`ha -300 0 -400`, `nt 100 -10 -200 150 2`). Last one could be a speed modifier or something.|
+|**00B4**|180|`char_move`|Move character to position|\<chara\> \<x\> \<y\> \<z\> [duration (ms)] [smooth 0/1/2] (`ha 100 -10 -200 150 2`). Smooth: 0 = none, 1 = start slow, 2 = end slow, default = 2.|
 |00BB|187|`wait`|Sleep for n milliseconds|Time in ms. May have a second arg, I have no idea what it does.|
 |**00E7**|231|`video`|Play video file|`op`, `ED_Main`, `ED_Main2`|
 |**00E9**|233|`sound_`|Play sound effect, only used once|`SE062`|
@@ -44,7 +44,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |00EF|239||Something with the chip images|<number> <filename> (`0 CI_SD01`)|
 |00F0|240||unknown|`0` to `7`|
 |00F1|241||unknown|`0` to `7`|
-|**00F5**|245|`camera`|Move camera|\<x\> \<y\> \<z\> [unkn. coord] [0/1/2] (`200 300 400`, `450 350 650 250 2`)|
+|**00F5**|245|`camera`|Move camera|\<x\> \<y\> \<z\> [unkn. coord] [0/1/2] (`450 350 650 250 2`). Smooth: 0 = none, 1 = start slow, 2 = end slow, default = 2.|
 |00F6|246||unknown|`0` or `1`|
 |00F7|247|`scene_show`|Shows the scene (if hidden by `scene_hide`)|none|
 |00F8|248|`scene_hide`|Hides everything in the scene (except text)|none|
