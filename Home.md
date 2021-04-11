@@ -4,11 +4,11 @@ Here I am going to collect all kinds of information I found out about the TS-Sys
 
 # Navigation
 ## [[Home]] (&larr; you are here)
-### [[Opcodes]]
+## [[Opcodes]]
 * [[Choose and Select]]
 * [[Meta Instructions]]
 * [[Variables]]
 
-### Engine
+## Engine
 * [[Map]]
 * [[Movement]]
