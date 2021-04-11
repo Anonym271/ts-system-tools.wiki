@@ -1,5 +1,5 @@
 ### General
-The scripts can define, set and read variables within the game. They can be used to branch depending on the user's choices or to unlock features in the menu.
+The scripts can define, set and read variables within the game. They can be used to branch the story depending on the user's choices or to unlock features in the menu.
 
 ### Opcodes
 Variables are used together with the two opcodes `set` and `if`. They both accept simple logical and mathematical operations, where `set` expects an assignment (e.g. `s_hanabi = s_hanabi + 1`) while `if` needs a boolean expression (e.g. `s_rikka >= 4 && rikka_flag == 1`) and only executes the next statement if this evaluates to `true`.
