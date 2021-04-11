@@ -17,8 +17,8 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |006B|107|`char_speed`|Sets the speed (duration in ms) of the **next** character movement/show/hide animation.|Duration in ms (`0`, `2000`)|
 |**006C**|108||Again some kind of `char_sprite`|same as `char_sprite`|
 |006D|109||unknown|None|
-|**006E**|110|`if`|Execute next statement only if expression is true|[[Variable]] expression|
-|**0071**|113|`set`|Set variable to a value|[[Variable]] expression|
+|**006E**|110|`if`|Execute next statement only if expression is true|Operation on [[Variables]]|
+|**0071**|113|`set`|Set variable to a value|Operation on [[Variables]]|
 |0072|114|`jump`|Jump to scene without returning|Scene label (`a03@S3`)|
 |**0073**|115|`choose`|Lets the player choose between different `select` options. [Details](https://github.com/Anonym271/ts-system-tools/wiki/Choose-and-Select)|Number of choices, binary, one byte|
 |0075|117||unknown|Mostly 1 or 2 numbers (`13`, `20 1000`, `stop 500`)|
