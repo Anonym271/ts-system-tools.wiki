@@ -8,7 +8,7 @@ The map is a GUI component that is not contained in the Scenario.dat file. Its d
 |...|...|...|...|...|...|...|...|...|...|...|
 
 * The `Date` column works as the identifier that is used in the corresponding `map` call (meaning `map   "6/16"` would use the first row in the above table).
-* The `X Pos` columns specify the position of character X as a number from `1` to `10` (fix points on the map) or `-1` if the character should not be shown.
+* The `X Pos` columns specify the position of character X as a number from `1` to `11` (fix points on the map) or `-1` if the character should not be shown.
 * And finally the `X Jump` columns define to which scene label the program should jump if character X was selected. Note that this won't use the @-syntax of the compiled scripts (e.g. `b02a@b02a`). Instead just one part `label` is given (`b02a`) and the program will automatically jump to `label@label`.
 
 The csv file additionally contains a `_web`, a `_push` and a `_tech` version of each map layout. I currently have no idea what they are used for or when they get called (because the disassembled original Scenario.dat does not call any of them directly at least).
