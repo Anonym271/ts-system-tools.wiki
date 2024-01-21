@@ -29,7 +29,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |**007A**|122|`char_hide`|Hide given character, or all if none is given|Character ID (`ha`) or none (or `0` in one case, wtf?!)|
 |**007B**|123|`char_sprite_`|Same as `char_sprite` (?), only used once|\<chara\> \<face\> \<outfit\> (`nt tanosii sfk_b`) (and maybe also position)|
 |007C|124|`call`|Call a scene (with returning)|Scene label (`a00@a00`)|
-|**0099**|153|wiggle|Shake the screen|None|
+|**0099**|153|`wiggle`|Shake the screen|None|
 |009A|154||unknown|None|
 |**00A0**|160|`exit`|Exit the application (Probably. Occurs 2x in a row sometimes)|None|
 |00A3|163|`voice`|Play voice file|voice file name (`v_ha0000`)|
