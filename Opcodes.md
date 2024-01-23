@@ -41,9 +41,9 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |00EB|235||apply or remove effect|`sepia`, `Grayscale` or none|
 |00EC|236||apply or remove effect|`sepia`, `Grayscale` or none|
 |00ED|237|`hide_color`|Set color to show when `scene_hide` is active|`white`, `black`, `shite` (prob. typo by devs)|
-|00EF|239|chip_load|Load chip image into slot|<slot_number> <filename> (`0 CI_SD01`)|
-|00F0|240|chip_show|Show chip image in the given slot|<slot_number> (`0`)|
-|00F1|241|chip_hide|Hide chip image in the given slot|<slot_number> (`0`)|
+|00EF|239|`chip_load`|Load chip image into slot|<slot_number> <filename> (`0 CI_SD01`)|
+|00F0|240|`chip_show`|Show chip image in the given slot|<slot_number> (`0`)|
+|00F1|241|`chip_hide`|Hide chip image in the given slot|<slot_number> (`0`)|
 |**00F5**|245|`camera`|Move camera|\<x\> \<y\> \<z\> [duration (ms)] [&#x200B;[[Movement]]&#x200B;] (`450 350 650 250 2`)|
 |00F6|246||unknown|`0` or `1`|
 |00F7|247|`scene_show`|Shows the scene (if hidden by `scene_hide`)|none|
