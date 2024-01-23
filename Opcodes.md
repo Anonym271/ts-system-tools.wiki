@@ -11,7 +11,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |0048| 72|`clear`|Clear text. Nearly always the beginning of a frame.|None|
 |005A| 90|`scene`|Set current scene label (always the instruction at a scene's base)|Scene label (`a00@S1`)|
 |0065|101|`event_cg`|Hide all characters, set background to given event CG|CG name (`EV_HA02_0`) or `black`, `white`|
-|**0066**|102|`event_cg_`|Same as `event_cg` (?), only used once|CG name (`EV_IZ01_0`) or `black`, `white` (probably)|
+|**0066**|102|`event_cg2`|Same as `event_cg` (?), only used once|CG name (`EV_IZ01_0`) or `black`, `white` (probably)|
 |0067|103|`bg`|Set background image|BG name (`bg11_0`) or `black`, `white`|
 |0069|105||unknown|One number (`0`, `2000`)|
 |006B|107|`char_speed`|Sets the speed (duration in ms) of the **next** character movement/show/hide animation.|Duration in ms (`0`, `2000`)|
@@ -27,7 +27,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |0078|120||unknown|Again 1 or 2 numbers|
 |0079|121|`char_sprite`|Set character sprite (& position, if given) and show character|\<chara\> \<face\> \<outfit\> [x y z] (`ha kanasii SEI_B_DEF`, `ha yorokob2 SEI_A_DEF 0 0 -400`)|
 |**007A**|122|`char_hide`|Hide given character, or all if none is given|Character ID (`ha`) or none (or `0` in one case, wtf?!)|
-|**007B**|123|`char_sprite_`|Same as `char_sprite` (?), only used once|\<chara\> \<face\> \<outfit\> (`nt tanosii sfk_b`) (and maybe also position)|
+|**007B**|123|`char_sprite2`|Same as `char_sprite` (?), only used once|\<chara\> \<face\> \<outfit\> (`nt tanosii sfk_b`) (and maybe also position)|
 |007C|124|`call`|Call a scene (with returning)|Scene label (`a00@a00`)|
 |**0099**|153|`wiggle`|Shake the screen|None|
 |009A|154||unknown|None|
@@ -36,7 +36,7 @@ There are **59 opcodes** in total used in the game Tropical Kiss. The ones that 
 |**00B4**|180|`char_move`|Move character to position|\<chara\> \<x\> \<y\> \<z\> [duration (ms)] [&#x200B;[[Movement]]&#x200B;] (`ha 100 -10 -200 150 2`)|
 |00BB|187|`wait`|Sleep for n milliseconds|Time in ms. May have a second arg, I have no idea what it does.|
 |**00E7**|231|`video`|Play video file|`op`, `ED_Main`, `ED_Main2`|
-|**00E9**|233|`sound_`|Play sound effect, only used once|`SE062`|
+|**00E9**|233|`sound2`|Play sound effect, only used once|`SE062`|
 |00EA|234||unknown|none or `2000` (coordinate?)|
 |00EB|235||apply or remove effect|`sepia`, `Grayscale` or none|
 |00EC|236||apply or remove effect|`sepia`, `Grayscale` or none|
