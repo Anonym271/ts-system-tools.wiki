@@ -1,6 +1,9 @@
 This is a summary of everything I have found out about the opcodes in the scene system so far.
 
-There are **59 opcodes** in total used in the game Tropical Kiss. The ones that need further research (besides the unknown ones) are **marked**:
+The embedded compiler in the TSSystem binary defines at least 168 instructions (I will upload more details on the embedded compiler soon(TM)).
+However, only **59 opcodes** are actually used in the game Tropical Kiss.
+
+The following is a summary of what I found out by analysing the Scenario.dat and with trial and error. The opcodes that need further research (besides the unknown ones) are **marked**:
 |Opcode (Hex)|Opcode (Dec)|Name|Description|Argument (Example)|
 |-----------:|-----------:|----|-----------|---------|
 |0003|  3|`meta`|Gives [[Meta Instructions]] to the engine. Name might change, I don't like it.|Text (Shift-JIS encoded)|
