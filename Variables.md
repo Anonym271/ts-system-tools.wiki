@@ -20,18 +20,18 @@ Tropical Kiss seems to contain the following tokens:
 
 Furthermore, the following tokens can be found within the compiler inside the TSSystem.exe binary:
 |Token ID (Hex)|Description|Examples|
-|---|---|---|
-|&&|||
-|\|\||||
-|+=|||
-|-=|||
-|/=|||
-|*=|||
-|%=|||
-|<=|||
-|>=|||
-|!=|||
-|==|||
+||---|---|---|
+||&&||
+||\|\|||
+||+=||
+||-=||
+||/=||
+||*=||
+||%=||
+||<=||
+||>=||
+||!=||
+||==||
 
 
 This are only the used ones, reversing the script compiler should reveal the remaining tokens.
