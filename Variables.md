@@ -18,6 +18,22 @@ Tropical Kiss seems to contain the following tokens:
 |12|=||
 |14|&&||
 
+Furthermore, the following tokens can be found within the compiler inside the TSSystem.exe binary:
+|Token ID (Hex)|Description|Examples|
+|---|---|---|
+|&&|||
+|\|\||||
+|+=|||
+|-=|||
+|/=|||
+|*=|||
+|%=|||
+|<=|||
+|>=|||
+|!=|||
+|==|||
+
+
 This are only the used ones, reversing the script compiler should reveal the remaining tokens.
 
 Fun fact: in the original Scenario.dat files, the filler bytes of the tokens (after the null-terminator) didn't get nulled, so you can probably see some memory of the compiler leaked here.
