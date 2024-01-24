@@ -32,6 +32,8 @@ Furthermore, the following tokens can be found within the compiler inside the TS
 ||>=||
 ||!=||
 ||==||
+||-||
+||` ` (Whitespace)||
 
 
 This are only the used ones, reversing the script compiler should reveal the remaining tokens.
