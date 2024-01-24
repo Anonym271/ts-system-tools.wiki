@@ -39,7 +39,7 @@ This are only the used ones, reversing the script compiler should reveal the rem
 Fun fact: in the original Scenario.dat files, the filler bytes of the tokens (after the null-terminator) didn't get nulled, so you can probably see some memory of the compiler leaked here.
 
 ### Global Variables
-Every variable prefixed with `g_` (e.g. the ending flags like `g_hanabi_clear`) is treated as a global variable. These variables can be accessed from every save file and are stored under `%APPDATA%\Twinkle\TropicalKiss\global.sav`. The format of this file is trivial:
+Every variable prefixed with `g_` (e.g. the ending flags like `g_hanabi_clear`) is treated as a global (savegame independent) variable. These variables can be accessed from every save file and are stored under `%APPDATA%\Twinkle\TropicalKiss\global.sav`. The format of this file is trivial:
 ```
 int32 var_count
 for i = 0 to var_count:
